@@ -8832,6 +8832,17 @@
    "unit": "h",
    "note": "依琳加班1小时，嘉仪加班1小时，玉叶加班1小时",
    "created": 1795876221507
+  },
+  {
+   "id": "mx0v760da2xwi",
+   "date": "2026-11-29",
+   "hostId": "msdfjxebrmgu4",
+   "hostName": "静端",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "静端休假",
+   "created": 1795897829677
   }
  ],
  "deleted": [
