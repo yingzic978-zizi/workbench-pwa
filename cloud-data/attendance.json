@@ -8744,6 +8744,94 @@
    "unit": "天",
    "note": "佳欣休假",
    "created": 1795808618588
+  },
+  {
+   "id": "mx06986zyknm1",
+   "date": "2026-11-30",
+   "hostId": "mtzupombheu63",
+   "hostName": "雅玲",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "雅玲休假",
+   "created": 1795855935419
+  },
+  {
+   "id": "mx07auz0ue9oz",
+   "date": "2026-11-30",
+   "hostId": "msd2ckzlo7zfu",
+   "hostName": "依琳",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "依琳休假",
+   "created": 1795857691212
+  },
+  {
+   "id": "mx07svuj9bcjz",
+   "date": "2026-11-28",
+   "hostId": "msn0bk5crhed8",
+   "hostName": "晓铃",
+   "type": "加班",
+   "hours": 4,
+   "unit": "h",
+   "note": "晓铃加班4小时，泽玲加班5小时",
+   "created": 1795858532155
+  },
+  {
+   "id": "mx07svv8rh0w9",
+   "date": "2026-11-28",
+   "hostId": "msio9vcy0wa17",
+   "hostName": "泽玲",
+   "type": "加班",
+   "hours": 5,
+   "unit": "h",
+   "note": "晓铃加班4小时，泽玲加班5小时",
+   "created": 1795858532180
+  },
+  {
+   "id": "mx0d5y3gkp3az",
+   "date": "2026-11-29",
+   "hostId": "msyrrpdhikfl4",
+   "hostName": "小曼",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "小曼休假",
+   "created": 1795867539676
+  },
+  {
+   "id": "mx0ic10mb1ywu",
+   "date": "2026-11-29",
+   "hostId": "msd2ckzlo7zfu",
+   "hostName": "依琳",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "依琳加班1小时，嘉仪加班1小时，玉叶加班1小时",
+   "created": 1795876221478
+  },
+  {
+   "id": "mx0ic11d4mux4",
+   "date": "2026-11-29",
+   "hostId": "msd2catkank4m",
+   "hostName": "嘉仪",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "依琳加班1小时，嘉仪加班1小时，玉叶加班1小时",
+   "created": 1795876221505
+  },
+  {
+   "id": "mx0ic11f5q0fa",
+   "date": "2026-11-29",
+   "hostId": "msd2bipk21u5k",
+   "hostName": "玉叶",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "依琳加班1小时，嘉仪加班1小时，玉叶加班1小时",
+   "created": 1795876221507
   }
  ],
  "deleted": [
