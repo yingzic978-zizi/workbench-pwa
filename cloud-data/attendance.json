@@ -8898,6 +8898,17 @@
    "unit": "h",
    "note": "佳欣加班5小时，曼虹加班5小时，晓铃加班4小时，泽玲加班5小时",
    "created": 1795937137240
+  },
+  {
+   "id": "mx1jok0n8f9do",
+   "date": "2026-11-30",
+   "hostId": "msur7krbq78wg",
+   "hostName": "梦淇",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "梦淇休假",
+   "created": 1795938951767
   }
  ],
  "deleted": [
