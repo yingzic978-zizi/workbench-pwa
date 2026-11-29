@@ -8964,6 +8964,17 @@
    "unit": "h",
    "note": "妙虹加班1小时，婷婷加班1小时",
    "created": 1795953479641
+  },
+  {
+   "id": "mx1tnknht0q51",
+   "date": "2026-11-09",
+   "hostId": "msvd5okqyo3t2",
+   "hostName": "静",
+   "type": "加班",
+   "hours": 5,
+   "unit": "h",
+   "note": "静加班5小时",
+   "created": 1795955702093
   }
  ],
  "deleted": [
