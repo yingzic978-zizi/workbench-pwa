@@ -8986,6 +8986,17 @@
    "unit": "h",
    "note": "静加班5小时",
    "created": 1795956355435
+  },
+  {
+   "id": "mx30r4zebl73s",
+   "date": "2026-12-01",
+   "hostId": "msd2es6reshto",
+   "hostName": "珀琪",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "珀琪休假",
+   "created": 1796028091898
   }
  ],
  "deleted": [
