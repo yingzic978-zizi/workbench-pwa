@@ -8997,6 +8997,17 @@
    "unit": "天",
    "note": "珀琪休假",
    "created": 1796028091898
+  },
+  {
+   "id": "mx33pjsqosbk9",
+   "date": "2026-12-02",
+   "hostId": "msd2ijxv3o7hz",
+   "hostName": "吉吉",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "吉吉休假",
+   "created": 1796033056634
   }
  ],
  "deleted": [
