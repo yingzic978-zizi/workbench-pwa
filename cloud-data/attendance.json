@@ -8988,17 +8988,6 @@
    "created": 1795956355435
   },
   {
-   "id": "mx30r4zebl73s",
-   "date": "2026-12-01",
-   "hostId": "msd2es6reshto",
-   "hostName": "珀琪",
-   "type": "请假",
-   "hours": 1,
-   "unit": "天",
-   "note": "珀琪休假",
-   "created": 1796028091898
-  },
-  {
    "id": "mx33pjsqosbk9",
    "date": "2026-12-02",
    "hostId": "msd2ijxv3o7hz",
@@ -9109,7 +9098,8 @@
   "mwx56k8ziwegx",
   "mwvxr9gjkw9l9",
   "mwx4z7kkknle5",
-  "mwx4z7kitdcjz"
+  "mwx4z7kitdcjz",
+  "mx30r4zebl73s"
  ],
  "hosts": [
   {
