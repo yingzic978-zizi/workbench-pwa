@@ -9008,6 +9008,28 @@
    "unit": "天",
    "note": "吉吉休假",
    "created": 1796033056634
+  },
+  {
+   "id": "mx4qjknwylb3t",
+   "date": "2026-12-02",
+   "hostId": "msd2ijxz4iar0",
+   "hostName": "育锈",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "育锈加班1小时",
+   "created": 1796131875164
+  },
+  {
+   "id": "mx65ski1npoae",
+   "date": "2026-12-02",
+   "hostId": "msk1h47268vhz",
+   "hostName": "佳欣",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "佳欣休假",
+   "created": 1796217955273
   }
  ],
  "deleted": [
