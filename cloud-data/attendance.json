@@ -9085,6 +9085,17 @@
    "unit": "h",
    "note": "昭芹加班1小时，依琳加班1小时，嘉仪加班1小时",
    "created": 1796386920751
+  },
+  {
+   "id": "mx8yfdebr0xyc",
+   "date": "2026-12-05",
+   "hostId": "msd2es6reshto",
+   "hostName": "珀琪",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "珀琪休假",
+   "created": 1796386980755
   }
  ],
  "deleted": [
