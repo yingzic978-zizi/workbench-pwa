@@ -9041,6 +9041,50 @@
    "unit": "天",
    "note": "玉叶休假",
    "created": 1796305370108
+  },
+  {
+   "id": "mx8uxwhlqz1wu",
+   "date": "2026-12-04",
+   "hostId": "msd2es6reshto",
+   "hostName": "珀琪",
+   "type": "请假",
+   "hours": 1,
+   "unit": "h",
+   "note": "珀琪请假1小时",
+   "created": 1796381126841
+  },
+  {
+   "id": "mx8ye32r54uye",
+   "date": "2026-12-05",
+   "hostId": "msd2e2o1n9r8i",
+   "hostName": "昭芹",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "昭芹加班1小时，依琳加班1小时，嘉仪加班1小时",
+   "created": 1796386920723
+  },
+  {
+   "id": "mx8ye33izifeh",
+   "date": "2026-12-05",
+   "hostId": "msd2ckzlo7zfu",
+   "hostName": "依琳",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "昭芹加班1小时，依琳加班1小时，嘉仪加班1小时",
+   "created": 1796386920750
+  },
+  {
+   "id": "mx8ye33juj466",
+   "date": "2026-12-05",
+   "hostId": "msd2catkank4m",
+   "hostName": "嘉仪",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "昭芹加班1小时，依琳加班1小时，嘉仪加班1小时",
+   "created": 1796386920751
   }
  ],
  "deleted": [
