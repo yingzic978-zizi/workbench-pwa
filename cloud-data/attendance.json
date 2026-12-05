@@ -9096,6 +9096,28 @@
    "unit": "天",
    "note": "珀琪休假",
    "created": 1796386980755
+  },
+  {
+   "id": "mx9w37b813y52",
+   "date": "2026-12-05",
+   "hostId": "msd2ijxz4iar0",
+   "hostName": "育锈",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "育锈加班1小时，婷婷休假",
+   "created": 1796443519940
+  },
+  {
+   "id": "mx9w37c5elypg",
+   "date": "2026-12-05",
+   "hostId": "msd4osuzgzxw8",
+   "hostName": "婷婷",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "育锈加班1小时，婷婷休假",
+   "created": 1796443519973
   }
  ],
  "deleted": [
