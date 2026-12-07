@@ -9294,6 +9294,50 @@
    "unit": "h",
    "note": "嘉琪加班5小时，静加班5小时，佳欣加班5小时，晓铃加班4小时，陈阳加班4小时，",
    "created": 1796572602754
+  },
+  {
+   "id": "mxcl79l3nx4xf",
+   "date": "2026-12-07",
+   "hostId": "msd4osuzgzxw8",
+   "hostName": "婷婷",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "婷婷加班1小时，月茹休假",
+   "created": 1796606632263
+  },
+  {
+   "id": "mxcl79lvu5iuk",
+   "date": "2026-12-07",
+   "hostId": "msd29zu4ka7x4",
+   "hostName": "月茹",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "婷婷加班1小时，月茹休假",
+   "created": 1796606632291
+  },
+  {
+   "id": "mxd0w099p1yf6",
+   "date": "2026-12-07",
+   "hostId": "msd4nyg4kkdv2",
+   "hostName": "嘉琪",
+   "type": "加班",
+   "hours": 5,
+   "unit": "h",
+   "note": "嘉琪加班5小时，静端加班5小时",
+   "created": 1796632980813
+  },
+  {
+   "id": "mxd0w09yibbeh",
+   "date": "2026-12-07",
+   "hostId": "msdfjxebrmgu4",
+   "hostName": "静端",
+   "type": "加班",
+   "hours": 5,
+   "unit": "h",
+   "note": "嘉琪加班5小时，静端加班5小时",
+   "created": 1796632980838
   }
  ],
  "deleted": [
