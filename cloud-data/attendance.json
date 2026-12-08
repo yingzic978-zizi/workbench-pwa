@@ -9382,6 +9382,28 @@
    "unit": "h",
    "note": "嘉琪加班5小时，静端加班5小时，晓铃加班4小时，曼虹加班5小时",
    "created": 1796683721573
+  },
+  {
+   "id": "mxe9m1wkgi9rf",
+   "date": "2026-12-08",
+   "hostId": "msirin9k9k8oq",
+   "hostName": "陈阳",
+   "type": "加班",
+   "hours": 4,
+   "unit": "h",
+   "note": "陈阳加班4小时，泽玲加班5小时",
+   "created": 1796708099108
+  },
+  {
+   "id": "mxe9m1xc8x3t9",
+   "date": "2026-12-08",
+   "hostId": "msio9vcy0wa17",
+   "hostName": "泽玲",
+   "type": "加班",
+   "hours": 5,
+   "unit": "h",
+   "note": "陈阳加班4小时，泽玲加班5小时",
+   "created": 1796708099136
   }
  ],
  "deleted": [
