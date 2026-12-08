@@ -9404,6 +9404,50 @@
    "unit": "h",
    "note": "陈阳加班4小时，泽玲加班5小时",
    "created": 1796708099136
+  },
+  {
+   "id": "mxeanfhv0rojh",
+   "date": "2026-12-13",
+   "hostId": "msur7krbq78wg",
+   "hostName": "梦淇",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "梦淇休假",
+   "created": 1796709842995
+  },
+  {
+   "id": "mxeaofeaomegb",
+   "date": "2026-12-18",
+   "hostId": "msur7krbq78wg",
+   "hostName": "梦淇",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "梦淇休假",
+   "created": 1796709889522
+  },
+  {
+   "id": "mxeaoleuh5411",
+   "date": "2026-12-19",
+   "hostId": "msur7krbq78wg",
+   "hostName": "梦淇",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "梦淇休假",
+   "created": 1796709897318
+  },
+  {
+   "id": "mxeaorarh1wpo",
+   "date": "2026-12-20",
+   "hostId": "msur7krbq78wg",
+   "hostName": "梦淇",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "梦淇休假",
+   "created": 1796709904947
   }
  ],
  "deleted": [
