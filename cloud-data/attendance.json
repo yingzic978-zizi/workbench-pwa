@@ -9461,17 +9461,6 @@
    "created": 1796709914149
   },
   {
-   "id": "mxerwd2k4l93b",
-   "date": "2026-12-09",
-   "hostId": "msd4osuzgzxw8",
-   "hostName": "婷婷",
-   "type": "加班",
-   "hours": 1,
-   "unit": "h",
-   "note": "婷婷加班1小时",
-   "created": 1796738813228
-  },
-  {
    "id": "mxes5lntwp1eg",
    "date": "2026-12-09",
    "hostId": "msd2ijxz4iar0",
@@ -9514,6 +9503,17 @@
    "unit": "天",
    "note": "妙虹休假",
    "created": 1796740273371
+  },
+  {
+   "id": "mxfrpnjyb0fm6",
+   "date": "2026-12-10",
+   "hostId": "msd2es6reshto",
+   "hostName": "珀琪",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "珀琪休假",
+   "created": 1796798966398
   }
  ],
  "deleted": [
@@ -9594,7 +9594,8 @@
   "mwvxr9gjkw9l9",
   "mwx4z7kkknle5",
   "mwx4z7kitdcjz",
-  "mx30r4zebl73s"
+  "mx30r4zebl73s",
+  "mxerwd2k4l93b"
  ],
  "hosts": [
   {
