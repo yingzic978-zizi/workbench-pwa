@@ -9448,6 +9448,72 @@
    "unit": "天",
    "note": "梦淇休假",
    "created": 1796709904947
+  },
+  {
+   "id": "mxeaoyedyv96o",
+   "date": "2026-12-21",
+   "hostId": "msur7krbq78wg",
+   "hostName": "梦淇",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "梦淇休假",
+   "created": 1796709914149
+  },
+  {
+   "id": "mxerwd2k4l93b",
+   "date": "2026-12-09",
+   "hostId": "msd4osuzgzxw8",
+   "hostName": "婷婷",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "婷婷加班1小时",
+   "created": 1796738813228
+  },
+  {
+   "id": "mxes5lntwp1eg",
+   "date": "2026-12-09",
+   "hostId": "msd2ijxz4iar0",
+   "hostName": "育锈",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "育锈加班1小时，曼玲加班1小时",
+   "created": 1796739244266
+  },
+  {
+   "id": "mxes5loftwql4",
+   "date": "2026-12-09",
+   "hostId": "msd2ijy4vnkru",
+   "hostName": "曼玲",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "育锈加班1小时，曼玲加班1小时",
+   "created": 1796739244287
+  },
+  {
+   "id": "mxesridyk7a6r",
+   "date": "2026-12-18",
+   "hostId": "msrco4dxudbe7",
+   "hostName": "妙虹",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "妙虹休假",
+   "created": 1796740266454
+  },
+  {
+   "id": "mxesrnq3rncby",
+   "date": "2026-12-30",
+   "hostId": "msrco4dxudbe7",
+   "hostName": "妙虹",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "妙虹休假",
+   "created": 1796740273371
   }
  ],
  "deleted": [
