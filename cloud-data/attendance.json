@@ -9560,17 +9560,6 @@
    "created": 1796813964072
   },
   {
-   "id": "mxg0n3u0x1zii",
-   "date": "2026-12-09",
-   "hostId": "msd4nyg4kkdv2",
-   "hostName": "嘉琪",
-   "type": "出勤",
-   "hours": 5,
-   "unit": "",
-   "note": "陈阳加班4小时，泽玲加班5小时，晓铃加班4小时，曼虹加班5小时，嘉琪5小时，静端5小时，佳欣5小时，小曼5小时",
-   "created": 1796813964072
-  },
-  {
    "id": "mxg0n3u13vixn",
    "date": "2026-12-09",
    "hostId": "msdfjxebrmgu4",
@@ -9683,7 +9672,8 @@
   "mwx4z7kkknle5",
   "mwx4z7kitdcjz",
   "mx30r4zebl73s",
-  "mxerwd2k4l93b"
+  "mxerwd2k4l93b",
+  "mxg0n3u0x1zii"
  ],
  "hosts": [
   {
