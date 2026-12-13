@@ -9998,6 +9998,39 @@
    "unit": "天",
    "note": "嘉琪休假，曼虹休假",
    "created": 1797134094921
+  },
+  {
+   "id": "mxlxoc80ogt55",
+   "date": "2026-12-14",
+   "hostId": "msd2ijxz4iar0",
+   "hostName": "育锈",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "育锈加班1小时，梦淇加班1小时",
+   "created": 1797171779808
+  },
+  {
+   "id": "mxlxoc8px514i",
+   "date": "2026-12-14",
+   "hostId": "msur7krbq78wg",
+   "hostName": "梦淇",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "育锈加班1小时，梦淇加班1小时",
+   "created": 1797171779833
+  },
+  {
+   "id": "mxlxrkobzxvkp",
+   "date": "2026-12-14",
+   "hostId": "msdfjxebrmgu4",
+   "hostName": "静端",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "静端休假",
+   "created": 1797171930731
   }
  ],
  "deleted": [
