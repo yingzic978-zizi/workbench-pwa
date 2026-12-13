@@ -9976,6 +9976,28 @@
    "unit": "天",
    "note": "佳欣休假",
    "created": 1797103292561
+  },
+  {
+   "id": "mxlb8mctxk5h2",
+   "date": "2026-12-13",
+   "hostId": "msd4nyg4kkdv2",
+   "hostName": "嘉琪",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "嘉琪休假，曼虹休假",
+   "created": 1797134094893
+  },
+  {
+   "id": "mxlb8mdldl0i0",
+   "date": "2026-12-13",
+   "hostId": "mssdz57ibvi67",
+   "hostName": "曼虹",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "嘉琪休假，曼虹休假",
+   "created": 1797134094921
   }
  ],
  "deleted": [
