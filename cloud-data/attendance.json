@@ -10064,6 +10064,28 @@
    "unit": "h",
    "note": "育锈加班1小时，梦淇加班1小时",
    "created": 1797251904115
+  },
+  {
+   "id": "mxn9o513w79l6",
+   "date": "2026-12-15",
+   "hostId": "msk1h47268vhz",
+   "hostName": "佳欣",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "佳欣休假",
+   "created": 1797252392055
+  },
+  {
+   "id": "mxn9obgbumigr",
+   "date": "2026-12-16",
+   "hostId": "msk1h47268vhz",
+   "hostName": "佳欣",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "佳欣休假",
+   "created": 1797252400380
   }
  ],
  "deleted": [
