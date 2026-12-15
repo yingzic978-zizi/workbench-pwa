@@ -10097,6 +10097,72 @@
    "unit": "天",
    "note": "依琳休假",
    "created": 1797318791039
+  },
+  {
+   "id": "mxod7fssyhq0j",
+   "date": "2026-12-19",
+   "hostId": "msd2ckzlo7zfu",
+   "hostName": "依琳",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "依琳休假",
+   "created": 1797318797500
+  },
+  {
+   "id": "mxod7mxuqp1o1",
+   "date": "2026-12-20",
+   "hostId": "msd2ckzlo7zfu",
+   "hostName": "依琳",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "依琳休假",
+   "created": 1797318806754
+  },
+  {
+   "id": "mxod7rmktfdx9",
+   "date": "2026-12-21",
+   "hostId": "msd2ckzlo7zfu",
+   "hostName": "依琳",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "依琳休假",
+   "created": 1797318812828
+  },
+  {
+   "id": "mxod7wm3us22t",
+   "date": "2026-12-22",
+   "hostId": "msd2ckzlo7zfu",
+   "hostName": "依琳",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "依琳休假",
+   "created": 1797318819291
+  },
+  {
+   "id": "mxojrcc52io5f",
+   "date": "2026-12-16",
+   "hostId": "msd29zu4ka7x4",
+   "hostName": "月茹",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "月茹加班1小时，梦淇加班1小时",
+   "created": 1797329803829
+  },
+  {
+   "id": "mxojrccwgau76",
+   "date": "2026-12-16",
+   "hostId": "msur7krbq78wg",
+   "hostName": "梦淇",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "月茹加班1小时，梦淇加班1小时",
+   "created": 1797329803856
   }
  ],
  "deleted": [
