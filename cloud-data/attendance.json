@@ -10086,6 +10086,17 @@
    "unit": "天",
    "note": "佳欣休假",
    "created": 1797252400380
+  },
+  {
+   "id": "mxod7atbc9ca3",
+   "date": "2026-12-18",
+   "hostId": "msd2ckzlo7zfu",
+   "hostName": "依琳",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "依琳休假",
+   "created": 1797318791039
   }
  ],
  "deleted": [
