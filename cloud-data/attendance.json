@@ -10196,6 +10196,39 @@
    "unit": "h",
    "note": "依琳加班1小时，昭芹加班1小时，玉叶加班1小时",
    "created": 1797338664564
+  },
+  {
+   "id": "mxoqbmr54df50",
+   "date": "2026-12-16",
+   "hostId": "msyrrpdhikfl4",
+   "hostName": "小曼",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "小曼休假",
+   "created": 1797340828146
+  },
+  {
+   "id": "mxq6mi6k3bn6p",
+   "date": "2026-12-17",
+   "hostId": "msd29zu4ka7x4",
+   "hostName": "月茹",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "月茹加班1小时，梦淇加班1小时",
+   "created": 1797428675468
+  },
+  {
+   "id": "mxq6mi7b2rd8p",
+   "date": "2026-12-17",
+   "hostId": "msur7krbq78wg",
+   "hostName": "梦淇",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "月茹加班1小时，梦淇加班1小时",
+   "created": 1797428675495
   }
  ],
  "deleted": [
