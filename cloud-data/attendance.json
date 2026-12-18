@@ -10240,6 +10240,50 @@
    "unit": "天",
    "note": "小曼休假",
    "created": 1797441446621
+  },
+  {
+   "id": "mxrgafrhsbkfn",
+   "date": "2026-12-22",
+   "hostId": "msd2ijxz4iar0",
+   "hostName": "育锈",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "育锈休假",
+   "created": 1797505374797
+  },
+  {
+   "id": "mxrgaks576r19",
+   "date": "2026-12-23",
+   "hostId": "msd2ijxz4iar0",
+   "hostName": "育锈",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "育锈休假",
+   "created": 1797505381301
+  },
+  {
+   "id": "mxswpnfvcl5jg",
+   "date": "2026-12-19",
+   "hostId": "msd4osuzgzxw8",
+   "hostName": "婷婷",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "婷婷加班1小时，曼玲加班1小时",
+   "created": 1797593424619
+  },
+  {
+   "id": "mxswpnglnuw09",
+   "date": "2026-12-19",
+   "hostId": "msd2ijy4vnkru",
+   "hostName": "曼玲",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "婷婷加班1小时，曼玲加班1小时",
+   "created": 1797593424645
   }
  ],
  "deleted": [
