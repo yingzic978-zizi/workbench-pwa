@@ -10438,17 +10438,6 @@
    "unit": "h",
    "note": "嘉琪加班5小时，曼虹加班5小时，晓玲加班4小时，静加班5小时",
    "created": 1797746110534
-  },
-  {
-   "id": "mxvrmkndfo4l1",
-   "date": "2026-12-21",
-   "hostId": "msd2ijxv3o7hz",
-   "hostName": "吉吉",
-   "type": "加班",
-   "hours": 1,
-   "unit": "h",
-   "note": "吉吉加班1场次",
-   "created": 1797766281481
   }
  ],
  "deleted": [
@@ -10541,7 +10530,8 @@
   "mxg0n3t8q1luk",
   "mxlxoc80ogt55",
   "mxvco8eh538iz",
-  "mxvrnnbjkvvud"
+  "mxvrnnbjkvvud",
+  "mxvrmkndfo4l1"
  ],
  "hosts": [
   {
