@@ -10361,6 +10361,28 @@
    "unit": "h",
    "note": "昭芹加班1小时，嘉仪加班1小时，玉叶加班1小时",
    "created": 1797680539273
+  },
+  {
+   "id": "mxunf8ci5y9no",
+   "date": "2026-12-20",
+   "hostId": "msdfjxebrmgu4",
+   "hostName": "静端",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "静端休假，佳欣休假",
+   "created": 1797698754306
+  },
+  {
+   "id": "mxunf8dcrutfp",
+   "date": "2026-12-20",
+   "hostId": "msk1h47268vhz",
+   "hostName": "佳欣",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "静端休假，佳欣休假",
+   "created": 1797698754336
   }
  ],
  "deleted": [
