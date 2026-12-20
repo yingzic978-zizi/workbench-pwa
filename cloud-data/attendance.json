@@ -10438,6 +10438,17 @@
    "unit": "h",
    "note": "嘉琪加班5小时，曼虹加班5小时，晓玲加班4小时，静加班5小时",
    "created": 1797746110534
+  },
+  {
+   "id": "mxvsg7qj0eouk",
+   "date": "2026-12-21",
+   "hostId": "msd4nyg4kkdv2",
+   "hostName": "嘉琪",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "嘉琪休假",
+   "created": 1797767664427
   }
  ],
  "deleted": [
