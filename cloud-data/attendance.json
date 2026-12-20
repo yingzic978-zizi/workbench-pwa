@@ -10383,6 +10383,61 @@
    "unit": "天",
    "note": "静端休假，佳欣休假",
    "created": 1797698754336
+  },
+  {
+   "id": "mxve9f07fkeg8",
+   "date": "2026-12-20",
+   "hostId": "msd2ijy4vnkru",
+   "hostName": "曼玲",
+   "type": "加班",
+   "hours": 1,
+   "unit": "h",
+   "note": "曼玲加班1小时",
+   "created": 1797743832631
+  },
+  {
+   "id": "mxvfm8mhfauzb",
+   "date": "2026-12-20",
+   "hostId": "msd4nyg4kkdv2",
+   "hostName": "嘉琪",
+   "type": "加班",
+   "hours": 5,
+   "unit": "h",
+   "note": "嘉琪加班5小时，曼虹加班5小时，晓玲加班4小时，静加班5小时",
+   "created": 1797746110505
+  },
+  {
+   "id": "mxvfm8n856q2y",
+   "date": "2026-12-20",
+   "hostId": "mssdz57ibvi67",
+   "hostName": "曼虹",
+   "type": "加班",
+   "hours": 5,
+   "unit": "h",
+   "note": "嘉琪加班5小时，曼虹加班5小时，晓玲加班4小时，静加班5小时",
+   "created": 1797746110532
+  },
+  {
+   "id": "mxvfm8n9z2fwi",
+   "date": "2026-12-20",
+   "hostId": "mxvfm8n9jhmkw",
+   "hostName": "晓玲",
+   "type": "加班",
+   "hours": 4,
+   "unit": "h",
+   "note": "嘉琪加班5小时，曼虹加班5小时，晓玲加班4小时，静加班5小时",
+   "created": 1797746110533
+  },
+  {
+   "id": "mxvfm8nav3mcc",
+   "date": "2026-12-20",
+   "hostId": "msvd5okqyo3t2",
+   "hostName": "静",
+   "type": "加班",
+   "hours": 5,
+   "unit": "h",
+   "note": "嘉琪加班5小时，曼虹加班5小时，晓玲加班4小时，静加班5小时",
+   "created": 1797746110534
   }
  ],
  "deleted": [
@@ -10473,7 +10528,8 @@
   "mxg0n3tzzcnw7",
   "mxg0n3tz2d7m1",
   "mxg0n3t8q1luk",
-  "mxlxoc80ogt55"
+  "mxlxoc80ogt55",
+  "mxvco8eh538iz"
  ],
  "hosts": [
   {
@@ -10688,6 +10744,12 @@
    "name": "毓华",
    "note": "",
    "created": 1795429528987
+  },
+  {
+   "id": "mxvfm8n9jhmkw",
+   "name": "晓玲",
+   "note": "",
+   "created": 1797746110533
   }
  ]
 }
