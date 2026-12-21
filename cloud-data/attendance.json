@@ -10449,6 +10449,39 @@
    "unit": "天",
    "note": "嘉琪休假",
    "created": 1797767664427
+  },
+  {
+   "id": "mxwzha4igrfos",
+   "date": "2026-12-21",
+   "hostId": "msirin9k9k8oq",
+   "hostName": "陈阳",
+   "type": "加班",
+   "hours": 4,
+   "unit": "h",
+   "note": "陈阳加班4小时，泽玲加班5小时",
+   "created": 1797839937666
+  },
+  {
+   "id": "mxwzha59d40ej",
+   "date": "2026-12-21",
+   "hostId": "msio9vcy0wa17",
+   "hostName": "泽玲",
+   "type": "加班",
+   "hours": 5,
+   "unit": "h",
+   "note": "陈阳加班4小时，泽玲加班5小时",
+   "created": 1797839937693
+  },
+  {
+   "id": "mxx5ywqim6je4",
+   "date": "2026-12-22",
+   "hostId": "msn0bk5crhed8",
+   "hostName": "晓铃",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "晓铃休假",
+   "created": 1797850837818
   }
  ],
  "deleted": [
