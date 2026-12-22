@@ -10515,6 +10515,17 @@
    "unit": "天",
    "note": "曼玲休假",
    "created": 1797854543028
+  },
+  {
+   "id": "mxy6u792tr13a",
+   "date": "2026-12-22",
+   "hostId": "msk1h47268vhz",
+   "hostName": "佳欣",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "佳欣休假",
+   "created": 1797912763958
   }
  ],
  "deleted": [
