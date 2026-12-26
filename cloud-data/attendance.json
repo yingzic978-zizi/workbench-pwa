@@ -10625,6 +10625,17 @@
    "unit": "天",
    "note": "静端休假",
    "created": 1798261793836
+  },
+  {
+   "id": "my3yog6y5mjk1",
+   "date": "2026-12-30",
+   "hostId": "mtybehqlz6gsd",
+   "hostName": "陈晨",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "陈晨休假",
+   "created": 1798261855738
   }
  ],
  "deleted": [
