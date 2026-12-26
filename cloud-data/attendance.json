@@ -10636,6 +10636,39 @@
    "unit": "天",
    "note": "陈晨休假",
    "created": 1798261855738
+  },
+  {
+   "id": "my3yopqsenex5",
+   "date": "2026-12-31",
+   "hostId": "mtybehqlz6gsd",
+   "hostName": "陈晨",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "陈晨休假",
+   "created": 1798261868116
+  },
+  {
+   "id": "my3yp2lz5qsrx",
+   "date": "2027-01-01",
+   "hostId": "mtybehqlz6gsd",
+   "hostName": "陈晨",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "陈晨休假",
+   "created": 1798261884791
+  },
+  {
+   "id": "my3zu2kcng5hc",
+   "date": "2026-12-26",
+   "hostId": "msvd5okqyo3t2",
+   "hostName": "静",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "静休假",
+   "created": 1798263797628
   }
  ],
  "deleted": [
@@ -10729,7 +10762,8 @@
   "mxlxoc80ogt55",
   "mxvco8eh538iz",
   "mxvrnnbjkvvud",
-  "mxvrmkndfo4l1"
+  "mxvrmkndfo4l1",
+  "my43w31pxum65"
  ],
  "hosts": [
   {
