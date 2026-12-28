@@ -10900,6 +10900,17 @@
    "unit": "天",
    "note": "依琳休假",
    "created": 1798464921713
+  },
+  {
+   "id": "my7m4zw3mqwus",
+   "date": "2026-12-29",
+   "hostId": "msyrrpdhikfl4",
+   "hostName": "小曼",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "小曼休假",
+   "created": 1798482657459
   }
  ],
  "deleted": [
