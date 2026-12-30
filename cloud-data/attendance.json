@@ -10977,6 +10977,17 @@
    "unit": "天",
    "note": "泽玲休假",
    "created": 1798625339181
+  },
+  {
+   "id": "my9z8ryr53ixr",
+   "date": "2026-12-31",
+   "hostId": "msyrrpdhikfl4",
+   "hostName": "小曼",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "小曼休假",
+   "created": 1798625601171
   }
  ],
  "deleted": [
