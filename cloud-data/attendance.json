@@ -10955,6 +10955,28 @@
    "unit": "天",
    "note": "小曼休假",
    "created": 1798551728980
+  },
+  {
+   "id": "my9x2vlmjq7op",
+   "date": "2027-01-01",
+   "hostId": "msd2ckzlo7zfu",
+   "hostName": "依琳",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "依琳休假",
+   "created": 1798621966714
+  },
+  {
+   "id": "my9z35t9t0n34",
+   "date": "2026-12-31",
+   "hostId": "msio9vcy0wa17",
+   "hostName": "泽玲",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "泽玲休假",
+   "created": 1798625339181
   }
  ],
  "deleted": [
