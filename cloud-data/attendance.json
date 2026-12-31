@@ -11065,6 +11065,17 @@
    "unit": "天",
    "note": "静端休假",
    "created": 1798712496340
+  },
+  {
+   "id": "mybfokf9ssc4z",
+   "date": "2027-01-01",
+   "hostId": "msyrrpdhikfl4",
+   "hostName": "小曼",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "小曼休假",
+   "created": 1798713677925
   }
  ],
  "deleted": [
