@@ -11043,6 +11043,17 @@
    "unit": "天",
    "note": "静休假，佳欣休假",
    "created": 1798631475501
+  },
+  {
+   "id": "mybec4gii5b0l",
+   "date": "2027-01-01",
+   "hostId": "msirin9k9k8oq",
+   "hostName": "陈阳",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "陈阳休假",
+   "created": 1798711417746
   }
  ],
  "deleted": [
