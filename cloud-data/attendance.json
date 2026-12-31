@@ -11054,6 +11054,17 @@
    "unit": "天",
    "note": "陈阳休假",
    "created": 1798711417746
+  },
+  {
+   "id": "mybez8pg0e157",
+   "date": "2027-01-01",
+   "hostId": "msdfjxebrmgu4",
+   "hostName": "静端",
+   "type": "请假",
+   "hours": 1,
+   "unit": "天",
+   "note": "静端休假",
+   "created": 1798712496340
   }
  ],
  "deleted": [
